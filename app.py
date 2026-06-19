@@ -32,8 +32,8 @@ st.markdown("---")
 st.header('Masukkan 4 Parameter Sensor:')
 c1, c2 = st.columns(2)
 with c1:
-    air_temp = st.number_input('1. Suhu Lingkungan (Kelvin)', min_value=290.0, max_value=310.0, value=298.0)
-    process_temp = st.number_input('2. Suhu Komponen (Kelvin)', min_value=300.0, max_value=320.0, value=308.0)
+    air_temp = st.number_input('1. Suhu Lingkungan (Kelvin)', min_value=200.0, max_value=400.0, value=298.0)
+    process_temp = st.number_input('2. Suhu Komponen (Kelvin)', min_value=200.0, max_value=400.0, value=308.0)
 with c2:
     rpm = st.number_input('3. Kecepatan Putaran Fan (RPM)', min_value=1100, max_value=3000, value=1500)
     wear = st.number_input('4. Durasi Pemakaian (Menit)', min_value=0, max_value=300, value=100)
